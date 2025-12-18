@@ -1,0 +1,24 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.# 编译产物目录
+  /build
+  /entry/build
+  /entry/oh_modules
+  /oh_modules
+
+  # 本地配置 (包含您的 SDK 路径，千万别传)
+  local.properties
+  .idea/
+
+  # 临时文件
+  .hvigor/
+  .DS_Store

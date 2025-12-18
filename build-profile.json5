@@ -1,0 +1,49 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/apple/.ohos/config/openharmony/default_MyApplication_xTEJr3I2iUGPXA7tgPZb5diaenfmcOjmLJuq8w7ySRg=.cer",
+          "storePassword": "0000001B95AFD9124094E3DE88C03656B77B5F66BE91D96C9ACEAE7082AB01FF1DC125456AF18814CE11FC",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BB983FBFAEDDEB228BDED793C7A513ADF7251CC4D9905232DBDE97F9B2AEDE3C0D4CC5A1C90C3DA",
+          "profile": "C:/Users/apple/.ohos/config/openharmony/default_MyApplication_xTEJr3I2iUGPXA7tgPZb5diaenfmcOjmLJuq8w7ySRg=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/apple/.ohos/config/openharmony/default_MyApplication_xTEJr3I2iUGPXA7tgPZb5diaenfmcOjmLJuq8w7ySRg=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
